@@ -2,7 +2,7 @@ import React from 'react'
 import '../../App.css'
 import './Contact.css'
 
-const image = new URL("../../images/Background8.jpg", import.meta.url)
+const image = new URL("../../images/Grey.png", import.meta.url)
 
 export default function Contact() {
     return (
